@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bantu"
-version = "1.0.0"
+version = "0.2.0"
 description = "A command-line bidirectional SQL schema and data migration tool between SQLite and SQL Server."
 readme = "README.md"
 requires-python = ">=3.10"

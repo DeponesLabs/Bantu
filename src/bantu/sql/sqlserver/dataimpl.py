@@ -6,7 +6,7 @@ import contextlib
 from typing import List, Tuple, Any
 
 from bantu.sql.sqlserver.schemaimpl import get_columns, get_primary_key
-from bantu.bdatetime.bdatetime import is_valid_dt_format, is_julian, from_julian
+from bantu.bdatetime.bdatetime import is_julian, from_julian
 
 def _clean_row_data(row: Tuple, skip_pk_index: int = -1) -> Tuple:
     

@@ -14,6 +14,7 @@ def is_table_exists(conn, table: str) -> bool:
     with contextlib.closing(conn.cursor()) as cursor:
         cursor.execute(sql)
         row = cursor.fetchone()
+        
         return (row and len(row) > 0 and int(row[0]) > 0)
     
 def get_tables(conn) -> List[str]:
