@@ -1,0 +1,29 @@
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDEs & Editors
+.vscode/
+.idea/
+.cursorignore
+.cursorindexingignore
+
+# Bantu Specific / Data
+output*/
+*.db
+*.sqlite
+*.sqlite3
+assets/
